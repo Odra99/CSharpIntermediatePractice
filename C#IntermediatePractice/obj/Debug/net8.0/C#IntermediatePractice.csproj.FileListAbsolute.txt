@@ -1,0 +1,14 @@
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\bin\Debug\net8.0\C#IntermediatePractice.exe
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\bin\Debug\net8.0\C#IntermediatePractice.deps.json
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\bin\Debug\net8.0\C#IntermediatePractice.runtimeconfig.json
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\bin\Debug\net8.0\C#IntermediatePractice.dll
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\bin\Debug\net8.0\C#IntermediatePractice.pdb
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\obj\Debug\net8.0\C#IntermediatePractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\obj\Debug\net8.0\C#IntermediatePractice.AssemblyInfoInputs.cache
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\obj\Debug\net8.0\C#IntermediatePractice.AssemblyInfo.cs
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\obj\Debug\net8.0\C#IntermediatePractice.csproj.CoreCompileInputs.cache
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\obj\Debug\net8.0\C#IntermediatePractice.dll
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\obj\Debug\net8.0\refint\C#IntermediatePractice.dll
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\obj\Debug\net8.0\C#IntermediatePractice.pdb
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\obj\Debug\net8.0\C#IntermediatePractice.genruntimeconfig.cache
+C:\Users\FOdra\Documents\GitHub\C#\C#IntermediatePractice\C#IntermediatePractice\obj\Debug\net8.0\ref\C#IntermediatePractice.dll
